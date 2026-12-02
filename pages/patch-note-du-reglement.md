@@ -5,6 +5,11 @@
 
 ***
 
+## 02/12/2026
+
+**Groupes illégaux**\
+➕ Nurserie interdite : un groupe ne peut pas faire garder ses coffres, entrepôts ou autres stockages par un civil, tout ce qu'il stocke doit être au nom d'un membre officiel du groupe
+
 ## 10/11/2026
 
 **SASP**\

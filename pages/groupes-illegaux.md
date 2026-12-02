@@ -14,6 +14,11 @@
 * Après la fin d’un projet illégal ou après avoir quitté un groupe vous pouvez continuer à jouer en **indépendant, en solo uniquement**. Il est interdit de rejoindre un groupe existant ou d’en créer un nouveau avec le même personnage. Si vous souhaitez rejoindre un autre groupe ou créer un nouveau projet, vous devez obligatoirement effectuer un **wipe total de votre personnage**.
 * Un manque de qualité RP, des infractions répétées au règlement ou une inactivité prolongée peuvent entraîner la suppression du groupe.
 
+#### 📦 Stockage du groupe (nurserie interdite)
+
+* La **nurserie** est interdite : il est interdit de faire garder ses coffres, entrepôts ou tout autre lieu de stockage par un civil, ou par toute personne qui ne fait pas partie du groupe.
+* Tout ce que le groupe stocke (coffres, entrepôts, planques, etc.) doit être **au nom d'un membre officiel du groupe**.
+
 <h2 align="center">Interactions entre factions</h2>
 
 #### ⛔**Actions interdites**
